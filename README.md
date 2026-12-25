@@ -1,6 +1,7 @@
 # 北溟鱼 轻量版 / Beimingyu Lite R1.0
 
 北溟鱼的独立轻量界面版本。作者为绘河-Huihe。
+代码和非中文的翻译由AI生成。
 
 使用 C++17 与 Windows 原生 Win32 控件，静态链接编译器运行库，发行 EXE 仅依赖 Windows 系统组件，无需安装 .NET。
 兼容目标为 Windows 10 1809 及以上版本和 Windows 11，当前构建为 x64。
